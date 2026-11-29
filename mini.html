@@ -181,7 +181,7 @@ async function load(){
 
   renderList(d.pendingCheckin, "checkinList", "checkin");
   renderList(d.pendingCheckout, "checkoutList", "checkout");
-  renderList(d.stayList || [], "stayList", "stay");
+  renderList(d.stayThrough || [], "stayList", "stay");
 }
 
 load();
