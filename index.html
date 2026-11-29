@@ -185,6 +185,11 @@ body {
   <table id="checkoutTable"></table>
 </div>
 
+<div class="section">
+  <h3 class="checkout-header">ห้องพักที่อยู่ต่อ</h3>
+  <table id="stayThroughTable"></table>
+</div>
+  
 <script src="js/global.js?v=3"></script>
 <script src="js/api.js?v=3"></script>
 
@@ -279,6 +284,7 @@ async function load() {
     // ===== TABLE =====
     renderTable(d.pendingCheckin, "checkinTable");
     renderTable(d.pendingCheckout, "checkoutTable");
+    renderTable(d.stayThrough, "stayThroughTable");
 
   } catch (err) {
     console.error("❌ DASHBOARD ERROR:", err);
