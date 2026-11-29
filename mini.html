@@ -146,19 +146,19 @@ function renderList(data, elId, type){
     `;
 
     // 🔵 stay มี checkbox
-    if(type==="stay"){
-      html += `
-      <div class="check-group">
-        <label>
-          <input type="checkbox" ${r.water ? "checked":""} disabled> water
-        </label>
+    // if(type==="stay"){
+    //   html += `
+    //   <div class="check-group">
+    //     <label>
+    //       <input type="checkbox" ${r.water ? "checked":""} disabled> water
+    //     </label>
 
-        <label>
-          <input type="checkbox" ${r.tissue ? "checked":""} disabled> tissue
-        </label>
-      </div>
-      `;
-    }
+    //     <label>
+    //       <input type="checkbox" ${r.tissue ? "checked":""} disabled> tissue
+    //     </label>
+    //   </div>
+    //   `;
+    // }
 
     html += `</div>`;
   });
